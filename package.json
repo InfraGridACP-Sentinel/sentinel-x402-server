@@ -1,0 +1,12 @@
+{
+  "name": "sentinel-x402-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Sentinel reputation API — x402 payment endpoint",
+  "dependencies": {
+    "@coinbase/x402": "^0.1.0",
+    "x402-express": "^1.1.0",
+    "express": "^4.21.0",
+    "ethers": "^6.13.0"
+  }
+}
